@@ -1,6 +1,6 @@
 {
   "appName": "Balance Sort",
-  "packageName": "com.shooaibhaidari.balancesort",
+  "packageName": "com.haidaritechnologies.balancesort",
   "version": "1.0.0",
   "versionCode": 1,
   "minAndroidSdk": 24,
@@ -9,12 +9,12 @@
   "offlineCapable": true,
   "localStorageKey": "bsort_save_v1",
   "urls": {
-    "developerWebsite": "https://shoaib.github.io/",
+    "developerWebsite": "https://shooaibhaidari1406.github.io/balance.sort/",
     "landingPage": "https://shoaib.github.io/",
-    "privacyPolicy": "https://shoaib.github.io/privacy.html",
-    "termsOfService": "https://shoaib.github.io/terms.html",
-    "supportPage": "https://shoaib.github.io/support.html",
-    "appAdsTxt": "https://shoaib.github.io/app-ads.txt"
+    "privacyPolicy": "https://shooaibhaidari1406.github.io/balance.sort/privacy.html",
+    "termsOfService": "https://shooaibhaidari1406.github.io/balance.sort/terms.html",
+    "supportPage": "https://shooaibhaidari1406.github.io/balance.sort/support.html",
+    "appAdsTxt": "https://shooaibhaidari1406.github.io/app-ads.txt"
   },
   "ads": {
     "provider": "Google AdMob",
@@ -25,10 +25,10 @@
     "neverShowInterstitialAfterRewarded": true,
     "bannerMinClearancePx": 16,
     "adUnits": {
-      "androidAppId": "ca-app-pub-0000000000000000~0000000000",
-      "banner": "ca-app-pub-0000000000000000/1111111111",
-      "interstitial": "ca-app-pub-0000000000000000/2222222222",
-      "rewarded": "ca-app-pub-0000000000000000/3333333333"
+      "androidAppId": "ca-app-pub-7042132925853721~3465386999",
+      "banner": "ca-app-pub-7042132925853721/3056137547",
+      "interstitial": "ca-app-pub-7042132925853721/5820087596",
+      "rewarded": "ca-app-pub-7042132925853721/1250287198"
     },
     "rewardedPlacements": [
       "undo_refill_plus_5",
