@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support &amp; FAQ — Balance Sort</title>
+    <meta
+      name="description"
+      content="Get help with Balance Sort, read answers to common gameplay and privacy questions, or contact the developer directly."
+    />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-link">
+          <img src="assets/icon.png" alt="Balance Sort icon" class="brand-icon" />
+          <span data-site="appName">Balance Sort</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Overview</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="support.html" aria-current="page">Support</a>
+        </nav>
+
+        <a href="privacy.html" class="header-cta">Privacy Policy</a>
+      </div>
+    </header>
+
+    <main class="doc-shell">
+      <header class="doc-header">
+        <div class="meta-line">
+          <span>Player Help Center</span>
+          <span aria-hidden="true">·</span>
+          <span>Balance Sort v<span data-site="version">1.0.0</span></span>
+          <span aria-hidden="true">·</span>
+          <a href="mailto:shooaibhaidari1406@gmail.com" data-site-mailto="developer.email">
+            shooaibhaidari1406@gmail.com
+          </a>
+        </div>
+        <h1>Support &amp; Frequently Asked Questions</h1>
+        <p class="doc-summary">
+          Find quick answers about seesaw mechanics, offline saves, skins, ads, and data deletion,
+          or send a message directly to the developer.
+        </p>
+      </header>
+
+      <article class="prose">
+        <section>
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How do I win a level in Balance Sort?</summary>
+              <div class="faq-body">
+                <p>
+                  Sort all balls so every non-empty tube holds only one matching color. From Level 6
+                  onward, you must also balance the left and right sides of the seesaw within the
+                  target weight tolerance shown at the top. Reaching an exact 0 weight difference
+                  helps you earn 3 stars.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>What do the Special Balls (Anvil, Balloon, Ice) do?</summary>
+              <div class="faq-body">
+                <p>
+                  <strong>Anvil Balls</strong> (Level 10+) have a heavy weight of 5 and tilt the
+                  seesaw strongly. <strong>Balloon Balls</strong> (Level 20+) carry a -1 lift weight
+                  that lightens their side of the beam. <strong>Ice Balls</strong> (Level 30+) start
+                  frozen and thaw automatically after you make 2 moves.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can I play Balance Sort completely offline?</summary>
+              <div class="faq-body">
+                <p>
+                  Yes. All 5,000+ levels, Endless Mode, Daily Challenges, Daily Missions, Streaks,
+                  Audio, and all 10 Skins work 100% offline. An internet connection is only needed
+                  if you choose to watch an optional rewarded video ad.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Why does a rewarded ad say "Ad not ready, try again"?</summary>
+              <div class="faq-body">
+                <p>
+                  Rewarded videos are supplied live by Google AdMob. If your device is offline, on a
+                  restricted network, or no video inventory is currently cached, the ad may take a
+                  moment to reload. Wait a few seconds and try again, or use your in-game coins
+                  where coin alternatives are offered.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>How do I enable Color-Blind Symbols or turn on Soft Music?</summary>
+              <div class="faq-body">
+                <p>
+                  Tap the gear icon in the top-right corner of the Home screen to open Settings. You
+                  can independently toggle Sound FX, Soft Music (off by default), Vibration,
+                  Color-Blind Symbols (adds distinct shapes onto each ball color), and Dark/Light
+                  mode, or replay the 3-step tutorial anytime.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>How do I reset my progress or delete all app data?</summary>
+              <div class="faq-body">
+                <p>
+                  All progress is stored locally on your Android device under
+                  <code class="mono">bsort_save_v1</code> and is never uploaded to a server. To
+                  erase all local data, open Android
+                  <strong>Settings &gt; Apps &gt; Balance Sort &gt; Storage &gt; Clear storage</strong>,
+                  or uninstall the game.
+                </p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <section id="contact-form">
+          <h2>Contact the Developer</h2>
+          <p>
+            Found a bug, stuck on a level, or have a privacy question? Fill out the form below to
+            compose a ready-to-send email to
+            <a href="mailto:shooaibhaidari1406@gmail.com" data-site-mailto="developer.email">
+              shooaibhaidari1406@gmail.com
+            </a>.
+          </p>
+
+          <form class="support-form" id="support-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="sf-name">Your Name</label>
+                <input id="sf-name" name="name" type="text" placeholder="Alex" required />
+              </div>
+
+              <div class="field">
+                <label for="sf-email">Your Email</label>
+                <input
+                  id="sf-email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="sf-topic">Topic</label>
+                <select id="sf-topic" name="topic">
+                  <option value="Gameplay or Level Question">Gameplay or Level Question</option>
+                  <option value="Bug Report">Bug Report</option>
+                  <option value="Ads or Rewards Issue">Ads or Rewards Issue</option>
+                  <option value="Privacy or Data Request">Privacy or Data Request</option>
+                  <option value="Feedback or Suggestion">Feedback or Suggestion</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="sf-device">Android Device &amp; Level (Optional)</label>
+                <input
+                  id="sf-device"
+                  name="device"
+                  type="text"
+                  placeholder="e.g. Pixel 8, Android 15, Level 42"
+                />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="sf-message">Message</label>
+              <textarea
+                id="sf-message"
+                name="message"
+                placeholder="Describe what happened or how we can help..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Open Email App</button>
+              <button type="button" id="copy-btn" class="btn-secondary">Copy Message Text</button>
+            </div>
+
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong data-site="appName">Balance Sort</strong>
+          <span>
+            &copy; <span id="year-copy">2026</span>
+            <span data-site="developer.name">Shooaib Haidari</span>
+          </span>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html">Overview</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="support.html">Support</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var developerEmail = 'shooaibhaidari1406@gmail.com';
+        var appName = 'Balance Sort';
+        var appVersion = '1.0.0';
+
+        var y = document.getElementById('year-copy');
+        if (y) y.textContent = String(new Date().getFullYear());
+
+        fetch('site.json')
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (!data) return;
+            if (data.developer && data.developer.email) developerEmail = data.developer.email;
+            if (data.appName) appName = data.appName;
+            if (data.version) appVersion = data.version;
+
+            var get = function (obj, path) {
+              return path.split('.').reduce(function (a, k) {
+                return a && a[k] !== undefined ? a[k] : null;
+              }, obj);
+            };
+            document.querySelectorAll('[data-site]').forEach(function (el) {
+              var val = get(data, el.getAttribute('data-site'));
+              if (val !== null) el.textContent = String(val);
+            });
+            document.querySelectorAll('[data-site-mailto]').forEach(function (el) {
+              var val = get(data, el.getAttribute('data-site-mailto'));
+              if (val) {
+                el.setAttribute('href', 'mailto:' + val);
+                el.textContent = String(val);
+              }
+            });
+          })
+          .catch(function () {});
+
+        var form = document.getElementById('support-form');
+        var copyBtn = document.getElementById('copy-btn');
+        var feedback = document.getElementById('form-feedback');
+
+        function buildMessage() {
+          var name = document.getElementById('sf-name').value.trim();
+          var email = document.getElementById('sf-email').value.trim();
+          var topic = document.getElementById('sf-topic').value;
+          var device = document.getElementById('sf-device').value.trim();
+          var msg = document.getElementById('sf-message').value.trim();
+
+          if (!name) return { error: 'Please enter your name.' };
+          if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            return { error: 'Please enter a valid email address.' };
+          }
+          if (msg.length < 8) {
+            return { error: 'Please enter a short description (at least 8 characters).' };
+          }
+
+          var subject = '[' + appName + ' v' + appVersion + '] ' + topic;
+          var body = [
+            'Name: ' + name,
+            'Reply Email: ' + email,
+            'Topic: ' + topic,
+            'Device / Level: ' + (device || 'Not specified'),
+            '',
+            'Message:',
+            msg
+          ].join('\n');
+
+          return { subject: subject, body: body };
+        }
+
+        function setFeedback(text, isError) {
+          feedback.textContent = text;
+          feedback.className = isError ? 'form-feedback error' : 'form-feedback';
+        }
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var res = buildMessage();
+          if (res.error) {
+            setFeedback(res.error, true);
+            return;
+          }
+          var mailto =
+            'mailto:' +
+            encodeURIComponent(developerEmail) +
+            '?subject=' +
+            encodeURIComponent(res.subject) +
+            '&body=' +
+            encodeURIComponent(res.body);
+          window.location.href = mailto;
+          setFeedback(
+            'Your email app should open now. If not, click "Copy Message Text" and email ' +
+              developerEmail +
+              '.',
+            false
+          );
+        });
+
+        copyBtn.addEventListener('click', function () {
+          var res = buildMessage();
+          if (res.error) {
+            setFeedback(res.error, true);
+            return;
+          }
+          var fullText = 'To: ' + developerEmail + '\nSubject: ' + res.subject + '\n\n' + res.body;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard
+              .writeText(fullText)
+              .then(function () {
+                setFeedback('Message copied. Paste it into an email to ' + developerEmail + '.', false);
+              })
+              .catch(function () {
+                setFeedback('Could not access clipboard. Please email ' + developerEmail + ' directly.', true);
+              });
+          } else {
+            setFeedback('Clipboard unavailable in this browser. Please email ' + developerEmail + '.', true);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "appName": "Balance Sort",
+  "tagline": "Sort the colors. Balance the seesaw. Play anywhere offline.",
+  "shortDescription": "Sort colorful weighted balls into glass tubes and balance the seesaw across 5,000+ calm offline puzzle levels.",
+  "version": "1.0.0",
+  "packageName": "com.shooaibhaidari.balancesort",
+  "category": "Puzzle",
+  "developer": {
+    "name": "Shooaib Haidari",
+    "handle": "shooaibhaidari1406",
+    "email": "shooaibhaidari1406@gmail.com",
+    "website": "https://shooaibhaidari1406.github.io"
+  },
+  "urls": {
+    "home": "https://shooaibhaidari1406.github.io/balance-sort/",
+    "privacy": "https://shooaibhaidari1406.github.io/balance-sort/privacy.html",
+    "terms": "https://shooaibhaidari1406.github.io/balance-sort/terms.html",
+    "support": "https://shooaibhaidari1406.github.io/balance-sort/support.html",
+    "appAdsTxt": "https://shooaibhaidari1406.github.io/app-ads.txt",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.shooaibhaidari.balancesort"
+  },
+  "legal": {
+    "effectiveDate": "2026-12-13",
+    "lastUpdated": "December 13, 2026",
+    "minimumAge": 13,
+    "storageKey": "bsort_save_v1",
+    "collectsPersonalData": false,
+    "hasUserAccounts": false,
+    "hasInAppPurchases": false,
+    "usesAnalyticsSdk": false,
+    "usesAdMob": true
+  },
+  "admob": {
+    "publisherId": "pub-0000000000000000",
+    "formats": ["Banner", "Interstitial", "Rewarded"],
+    "usesGoogleUmpConsent": true
+  },
+  "highlights": {
+    "curatedLevels": 5000,
+    "endlessMode": true,
+    "worlds": 5,
+    "skins": 10,
+    "achievements": 20,
+    "offlineFirst": true,
+    "colorBlindMode": true
+  }
+}

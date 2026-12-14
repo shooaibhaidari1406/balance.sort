@@ -1,0 +1,80 @@
+{
+  "appName": "Balance Sort",
+  "packageName": "com.shooaibhaidari.balancesort",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "minAndroidSdk": 24,
+  "targetAndroidSdk": 35,
+  "orientation": "portrait",
+  "offlineCapable": true,
+  "localStorageKey": "bsort_save_v1",
+  "urls": {
+    "developerWebsite": "https://shooaibhaidari1406.github.io",
+    "landingPage": "https://shooaibhaidari1406.github.io/balance-sort/",
+    "privacyPolicy": "https://shooaibhaidari1406.github.io/balance-sort/privacy.html",
+    "termsOfService": "https://shooaibhaidari1406.github.io/balance-sort/terms.html",
+    "supportPage": "https://shooaibhaidari1406.github.io/balance-sort/support.html",
+    "appAdsTxt": "https://shooaibhaidari1406.github.io/app-ads.txt"
+  },
+  "ads": {
+    "provider": "Google AdMob",
+    "adsEnabled": true,
+    "interstitialEvery": 3,
+    "interstitialMinGapSec": 90,
+    "firstInterstitialLevel": 3,
+    "neverShowInterstitialAfterRewarded": true,
+    "bannerMinClearancePx": 16,
+    "adUnits": {
+      "androidAppId": "ca-app-pub-0000000000000000~0000000000",
+      "banner": "ca-app-pub-0000000000000000/1111111111",
+      "interstitial": "ca-app-pub-0000000000000000/2222222222",
+      "rewarded": "ca-app-pub-0000000000000000/3333333333"
+    },
+    "rewardedPlacements": [
+      "undo_refill_plus_5",
+      "board_hint",
+      "extra_tube_max_3_per_level",
+      "extra_5_moves_out_of_moves",
+      "double_win_coins",
+      "double_weekly_chest",
+      "save_daily_streak_once",
+      "skin_unlock_winter_frost_4_ads",
+      "skin_unlock_jelly_glass_6_ads",
+      "skin_unlock_cosmic_candy_8_ads"
+    ]
+  },
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.VIBRATE",
+    "com.google.android.gms.permission.AD_ID"
+  ],
+  "gameBridge": {
+    "globalName": "window.GameBridge",
+    "methods": [
+      "showBanner",
+      "hideBanner",
+      "showInterstitial",
+      "showRewarded",
+      "exitApp"
+    ],
+    "events": [
+      "gamebridge:banner",
+      "gamebridge:pause",
+      "gamebridge:resume",
+      "gamebridge:back"
+    ]
+  },
+  "skins": [
+    { "id": "candy_lab", "name": "Candy Lab", "unlock": "free", "coins": 0 },
+    { "id": "ocean_pearls", "name": "Ocean Pearls", "unlock": "coins", "coins": 300 },
+    { "id": "galaxy_orbs", "name": "Galaxy Orbs", "unlock": "coins", "coins": 500 },
+    { "id": "crystal_gems", "name": "Crystal Gems", "unlock": "coins", "coins": 800 },
+    { "id": "sky_garden", "name": "Sky Garden", "unlock": "coins", "coins": 1200 },
+    { "id": "neon_arcade", "name": "Neon Arcade", "unlock": "coins", "coins": 1800 },
+    { "id": "golden_luxury", "name": "Golden Luxury", "unlock": "coins", "coins": 2500 },
+    { "id": "winter_frost", "name": "Winter Frost", "unlock": "ads_or_coins", "ads": 4, "coins": 1500 },
+    { "id": "jelly_glass", "name": "Jelly Glass", "unlock": "ads_or_coins", "ads": 6, "coins": 2000 },
+    { "id": "cosmic_candy", "name": "Cosmic Candy", "unlock": "ads_or_coins", "ads": 8, "coins": 3500 }
+  ]
+}

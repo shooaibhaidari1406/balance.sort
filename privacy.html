@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Balance Sort</title>
+    <meta
+      name="description"
+      content="Official Privacy Policy and Google Play Data Safety disclosure for Balance Sort by Shooaib Haidari."
+    />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-link">
+          <img src="assets/icon.png" alt="Balance Sort icon" class="brand-icon" />
+          <span data-site="appName">Balance Sort</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Overview</a>
+          <a href="privacy.html" aria-current="page">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="support.html">Support</a>
+        </nav>
+
+        <a href="support.html" class="header-cta">Contact Support</a>
+      </div>
+    </header>
+
+    <main class="doc-shell">
+      <header class="doc-header">
+        <div class="meta-line">
+          <span>Legal Documentation</span>
+          <span aria-hidden="true">·</span>
+          <span>Effective <span data-site="legal.lastUpdated">December 13, 2026</span></span>
+          <span aria-hidden="true">·</span>
+          <span class="mono" data-site="packageName">com.shooaibhaidari.balancesort</span>
+        </div>
+        <h1>Privacy Policy</h1>
+        <p class="doc-summary">
+          This Privacy Policy explains how <strong>Balance Sort</strong> (developed by
+          <strong data-site="developer.name">Shooaib Haidari</strong>) handles game progress,
+          device permissions, and third-party advertising through Google AdMob on Android.
+        </p>
+      </header>
+
+      <nav class="toc-box" aria-label="Table of contents">
+        <h2 class="toc-title">On this page</h2>
+        <ol class="toc-list">
+          <li><a href="#overview">1. Overview &amp; Offline-First Design</a></li>
+          <li><a href="#local-data">2. Data Stored Locally on Your Device</a></li>
+          <li><a href="#advertising">3. Third-Party Advertising (Google AdMob)</a></li>
+          <li><a href="#data-safety">4. Google Play Data Safety Summary</a></li>
+          <li><a href="#permissions">5. Device Permissions</a></li>
+          <li><a href="#gdpr-ccpa">6. Regional Privacy Rights (EEA/UK &amp; US)</a></li>
+          <li><a href="#children">7. Children's Privacy</a></li>
+          <li><a href="#deletion">8. Data Retention &amp; How to Delete Data</a></li>
+          <li><a href="#changes">9. Security &amp; Policy Updates</a></li>
+          <li><a href="#contact">10. Contact the Developer</a></li>
+        </ol>
+      </nav>
+
+      <article class="prose">
+        <section id="overview">
+          <h2>1. Overview &amp; Offline-First Design</h2>
+          <p>
+            <strong>Balance Sort</strong> is an offline-first single-player puzzle game. We do not
+            require account registration, sign-in, email addresses, or cloud profiles to play.
+          </p>
+          <p>
+            The developer (<strong data-site="developer.name">Shooaib Haidari</strong>) does
+            <strong>not</strong> operate any backend server that collects, stores, or sells your
+            personal information. The core puzzle game runs 100% locally on your device without
+            analytics trackers, social logins, or external API calls.
+          </p>
+          <p>
+            To keep Balance Sort free to play on Android, the app integrates
+            <strong>Google AdMob</strong> (provided by Google LLC) to display advertisements when an
+            internet connection is available. Details on AdMob data handling are provided in Section
+            3 below.
+          </p>
+        </section>
+
+        <section id="local-data">
+          <h2>2. Data Stored Locally on Your Device</h2>
+          <p>
+            To preserve your gameplay progress between sessions, Balance Sort stores a single local
+            save file inside your device's local application storage under the key
+            <code class="mono" data-site="legal.storageKey">bsort_save_v1</code>. This local save
+            contains only non-personal gameplay state:
+          </p>
+          <ul>
+            <li>Current level number and star ratings earned on completed levels</li>
+            <li>Virtual in-game balances (Coins, Undos, Hints, and Skin Pieces)</li>
+            <li>Unlocked visual skins, active equipped skin, and per-skin rewarded-ad progress</li>
+            <li>Daily Challenge completion dates, 30-day streak calendar progress, Weekly Chest state, Daily Missions, Star Road claims, and Achievement claims</li>
+            <li>Gameplay statistics (levels won, total moves, perfect balances, no-hint wins) and tutorial completion flag</li>
+            <li>User preferences: Sound FX, Soft Music, Vibration (Haptics), Color-Blind Symbols, and Dark/Light appearance</li>
+          </ul>
+          <p>
+            This save data remains strictly on your device. It is never uploaded to our servers and
+            is never shared with third parties by the game.
+          </p>
+        </section>
+
+        <section id="advertising">
+          <h2>3. Third-Party Advertising (Google AdMob)</h2>
+          <p>
+            Balance Sort uses <strong>Google AdMob</strong> on Android to serve three types of ads:
+          </p>
+          <ul>
+            <li>
+              <strong>Banner Ads:</strong> A small banner displayed along the bottom edge of the
+              screen with dedicated spacing below interactive controls.
+            </li>
+            <li>
+              <strong>Interstitial Ads:</strong> Full-screen ads displayed strictly at natural
+              breaks between completed levels (never mid-puzzle, capped by level interval and
+              cooldown timers, and never immediately after a Rewarded Ad).
+            </li>
+            <li>
+              <strong>Optional Rewarded Ads:</strong> User-initiated video ads clearly marked with a
+              TV/Ad icon that grant optional in-game rewards (such as extra Undos, a Hint, an Extra
+              Tube, extra moves, double coin rewards, streak protection, or unlocking selected
+              skins). Rewarded ads are never auto-played.
+            </li>
+          </ul>
+          <p>
+            When ads are enabled and your device is online, Google AdMob and its certified ad
+            technology partners may automatically collect and process certain device and usage data
+            over encrypted HTTPS/TLS connections, including:
+          </p>
+          <ul>
+            <li><strong>Device or other IDs:</strong> Android Advertising ID (AAID) and app set ID</li>
+            <li><strong>Approximate location:</strong> General region or country inferred from your IP address (never precise GPS)</li>
+            <li><strong>App activity &amp; ad interactions:</strong> Ad impressions, clicks, and video completion events for ad delivery, frequency capping, and fraud prevention</li>
+            <li><strong>Diagnostics &amp; device information:</strong> Device model, OS version, language, screen size, and SDK crash/performance logs</li>
+          </ul>
+          <p>
+            Google's collection and use of this data is governed by Google's own privacy policies:
+          </p>
+          <ul>
+            <li>
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+                Google Privacy Policy
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                How Google uses data when you use our partners' sites or apps
+              </a>
+            </li>
+            <li>
+              <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+                Google Ad Settings (Manage or Opt Out of Personalized Ads)
+              </a>
+            </li>
+          </ul>
+          <p>
+            Balance Sort does <strong>not</strong> include any other third-party advertising SDK,
+            social login SDK, crash-reporting SDK, or behavioral analytics service.
+          </p>
+        </section>
+
+        <section id="data-safety">
+          <h2>4. Google Play Data Safety Summary</h2>
+          <p>
+            The table below summarizes how data is handled in Balance Sort in alignment with Google
+            Play's Data Safety section:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Data Category</th>
+                  <th>Collected by Developer</th>
+                  <th>Collected by AdMob SDK</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Personal Info</strong> (Name, email, phone, account)</td>
+                  <td>No</td>
+                  <td>No</td>
+                  <td>Not collected (no account system)</td>
+                </tr>
+                <tr>
+                  <td><strong>Financial Info</strong> (Payments, purchases)</td>
+                  <td>No</td>
+                  <td>No</td>
+                  <td>No real-money in-app purchases</td>
+                </tr>
+                <tr>
+                  <td><strong>Approximate Location</strong> (IP-derived)</td>
+                  <td>No</td>
+                  <td>Yes (when online)</td>
+                  <td>Advertising, fraud prevention, regional consent</td>
+                </tr>
+                <tr>
+                  <td><strong>Precise Location (GPS)</strong></td>
+                  <td>No</td>
+                  <td>No</td>
+                  <td>Not requested or collected</td>
+                </tr>
+                <tr>
+                  <td><strong>App Activity</strong> (Ad views &amp; taps)</td>
+                  <td>No</td>
+                  <td>Yes (when online)</td>
+                  <td>Advertising measurement &amp; frequency capping</td>
+                </tr>
+                <tr>
+                  <td><strong>Device or Other IDs</strong> (Advertising ID)</td>
+                  <td>No</td>
+                  <td>Yes (when online)</td>
+                  <td>Advertising &amp; fraud prevention</td>
+                </tr>
+                <tr>
+                  <td><strong>App Info &amp; Performance</strong> (SDK diagnostics)</td>
+                  <td>No</td>
+                  <td>Yes (when online)</td>
+                  <td>Ad SDK stability &amp; fraud prevention</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            All network traffic initiated by the Google AdMob SDK is encrypted in transit using
+            HTTPS/TLS.
+          </p>
+        </section>
+
+        <section id="permissions">
+          <h2>5. Device Permissions</h2>
+          <p>
+            Balance Sort requests only the minimal Android permissions needed for gameplay feedback
+            and ad delivery:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Why It Is Used</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">android.permission.INTERNET</td>
+                  <td>Used by Google AdMob to load banner, interstitial, and rewarded ads when online. Core gameplay works fully offline.</td>
+                </tr>
+                <tr>
+                  <td class="mono">android.permission.ACCESS_NETWORK_STATE</td>
+                  <td>Checks whether a network connection is available before requesting an ad.</td>
+                </tr>
+                <tr>
+                  <td class="mono">android.permission.VIBRATE</td>
+                  <td>Provides optional light haptic feedback when moving balls and winning levels (can be turned off anytime in Settings).</td>
+                </tr>
+                <tr>
+                  <td class="mono">com.google.android.gms.permission.AD_ID</td>
+                  <td>Allows Google AdMob to access the Android Advertising ID on Android 13+ subject to your device privacy and consent settings.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Balance Sort never requests access to your camera, microphone, contacts, SMS, call logs,
+            photos/files, or precise GPS location.
+          </p>
+        </section>
+
+        <section id="gdpr-ccpa">
+          <h2>6. Regional Privacy Rights (EEA/UK &amp; US)</h2>
+          <h3>European Economic Area (EEA), United Kingdom &amp; Switzerland (GDPR)</h3>
+          <p>
+            Where required by applicable law, Balance Sort uses Google's User Messaging Platform
+            (UMP) consent framework before requesting personalized ads. Users in the EEA, UK, and
+            Switzerland may choose between personalized and non-personalized ads, and may withdraw or
+            update their consent choices at any time through their device settings or the in-app
+            privacy consent options where applicable.
+          </p>
+
+          <h3>California &amp; US State Privacy Laws (CCPA / CPRA)</h3>
+          <p>
+            We do not sell your personal information for monetary consideration. Third-party ad
+            networks such as Google AdMob may process your Advertising ID for interest-based
+            advertising unless you opt out. You can opt out of personalized advertising at any time
+            on Android via <strong>Settings &gt; Google &gt; Ads &gt; Delete advertising ID</strong>
+            (or <strong>Opt out of Ads Personalization</strong>), or through
+            <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+              Google Ad Settings
+            </a>.
+          </p>
+        </section>
+
+        <section id="children">
+          <h2>7. Children's Privacy</h2>
+          <p>
+            Balance Sort is designed for a general audience and is not directed to children under
+            the age of 13 (or the minimum age required to consent to data processing in your
+            country). We do not knowingly collect personal information from children.
+          </p>
+          <p>
+            If you are a parent or guardian and believe a child has provided personal information
+            through a support email or third-party ad service, please contact us at
+            <a href="mailto:shooaibhaidari1406@gmail.com" data-site-mailto="developer.email">
+              shooaibhaidari1406@gmail.com
+            </a>
+            and we will promptly delete any correspondence and assist you.
+          </p>
+        </section>
+
+        <section id="deletion">
+          <h2>8. Data Retention &amp; How to Delete Data</h2>
+          <p>
+            Because Balance Sort does not create user accounts or store personal profiles on remote
+            servers, there is no developer-hosted account to delete. You have complete control over
+            all locally stored data and advertising identifiers on your device:
+          </p>
+          <div class="info-panel">
+            <p>
+              <strong>Delete all local game progress:</strong> Open Android
+              <strong>Settings &gt; Apps &gt; Balance Sort &gt; Storage &amp; cache &gt; Clear storage</strong>
+              (or uninstall the Balance Sort app). This permanently removes
+              <code class="mono">bsort_save_v1</code> and resets all levels, coins, skins, and
+              settings.
+            </p>
+            <p>
+              <strong>Reset or delete your Advertising ID:</strong> Open Android
+              <strong>Settings &gt; Privacy &gt; Ads</strong> (or
+              <strong>Settings &gt; Google &gt; Ads</strong>) and select
+              <strong>Reset advertising ID</strong> or <strong>Delete advertising ID</strong>.
+            </p>
+            <p>
+              <strong>Delete support emails:</strong> If you ever email us for player support, we
+              keep your message only as long as needed to resolve your inquiry. You may request
+              deletion of your support emails at any time by writing to
+              <a href="mailto:shooaibhaidari1406@gmail.com" data-site-mailto="developer.email">
+                shooaibhaidari1406@gmail.com
+              </a>.
+            </p>
+          </div>
+        </section>
+
+        <section id="changes">
+          <h2>9. Security &amp; Policy Updates</h2>
+          <p>
+            Local game progress is sandboxed within Android's private application storage, and
+            Google AdMob network requests use HTTPS/TLS encryption. While no digital system can be
+            guaranteed 100% secure, minimizing data collection by design is our primary safeguard.
+          </p>
+          <p>
+            We may update this Privacy Policy from time to time to reflect changes in the game,
+            advertising partners, or legal requirements. Any updates will be published on this page
+            with a revised "Effective" date.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>10. Contact the Developer</h2>
+          <p>
+            If you have questions or requests regarding this Privacy Policy or Balance Sort's data
+            practices, please contact:
+          </p>
+          <ul>
+            <li><strong>Developer:</strong> <span data-site="developer.name">Shooaib Haidari</span></li>
+            <li><strong>Application:</strong> <span data-site="appName">Balance Sort</span> (<span class="mono" data-site="packageName">com.shooaibhaidari.balancesort</span>)</li>
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:shooaibhaidari1406@gmail.com" data-site-mailto="developer.email">
+                shooaibhaidari1406@gmail.com
+              </a>
+            </li>
+            <li><strong>Support Page:</strong> <a href="support.html">support.html</a></li>
+          </ul>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong data-site="appName">Balance Sort</strong>
+          <span>
+            &copy; <span id="year-copy">2026</span>
+            <span data-site="developer.name">Shooaib Haidari</span>
+          </span>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html">Overview</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="support.html">Support</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var y = document.getElementById('year-copy');
+        if (y) y.textContent = String(new Date().getFullYear());
+        fetch('site.json')
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (!data) return;
+            var get = function (obj, path) {
+              return path.split('.').reduce(function (a, k) {
+                return a && a[k] !== undefined ? a[k] : null;
+              }, obj);
+            };
+            document.querySelectorAll('[data-site]').forEach(function (el) {
+              var val = get(data, el.getAttribute('data-site'));
+              if (val !== null) el.textContent = String(val);
+            });
+            document.querySelectorAll('[data-site-mailto]').forEach(function (el) {
+              var val = get(data, el.getAttribute('data-site-mailto'));
+              if (val) {
+                el.setAttribute('href', 'mailto:' + val);
+                el.textContent = String(val);
+              }
+            });
+          })
+          .catch(function () {});
+      })();
+    </script>
+  </body>
+</html>

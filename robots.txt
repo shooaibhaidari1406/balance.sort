@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shooaibhaidari1406.github.io/balance-sort/sitemap.xml
