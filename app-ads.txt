@@ -4,7 +4,7 @@
 #    (Find it in AdMob > Settings > Account Information, format: pub-XXXXXXXXXXXXXXXX).
 # 2. Keep the certification authority ID f08c47fec0942fa0 unchanged (Google's official ID).
 # 3. Host this file at the ROOT of your developer website domain:
-#    https://shooaibhaidari1406.github.io/app-ads.txt
-#    (In Google Play Console > Store settings > Developer website, enter https://shooaibhaidari1406.github.io)
+#    https://shoaib.github.io/app-ads.txt
+#    (In Google Play Console > Store settings > Developer website, enter https://shoaib.github.io/)
 
-google.com, pub-7042132925853721, DIRECT, f08c47fec0942fa0
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

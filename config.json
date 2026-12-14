@@ -9,12 +9,12 @@
   "offlineCapable": true,
   "localStorageKey": "bsort_save_v1",
   "urls": {
-    "developerWebsite": "https://shooaibhaidari1406.github.io",
-    "landingPage": "https://shooaibhaidari1406.github.io/balance-sort/",
-    "privacyPolicy": "https://shooaibhaidari1406.github.io/balance-sort/privacy.html",
-    "termsOfService": "https://shooaibhaidari1406.github.io/balance-sort/terms.html",
-    "supportPage": "https://shooaibhaidari1406.github.io/balance-sort/support.html",
-    "appAdsTxt": "https://shooaibhaidari1406.github.io/app-ads.txt"
+    "developerWebsite": "https://shoaib.github.io/",
+    "landingPage": "https://shoaib.github.io/",
+    "privacyPolicy": "https://shoaib.github.io/privacy.html",
+    "termsOfService": "https://shoaib.github.io/terms.html",
+    "supportPage": "https://shoaib.github.io/support.html",
+    "appAdsTxt": "https://shoaib.github.io/app-ads.txt"
   },
   "ads": {
     "provider": "Google AdMob",

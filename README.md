@@ -29,19 +29,17 @@ Upload everything inside this folder to your GitHub repository (for example, `sh
 
 ### 3. Critical Rule for `app-ads.txt`
 Google AdMob **only checks `app-ads.txt` at the root of your domain**:
-- Put `app-ads.txt` in your root user repo (`https://shooaibhaidari1406.github.io/app-ads.txt`).
-- In **Google Play Console > Grow > Store presence > Store settings > Developer website**, enter `https://shooaibhaidari1406.github.io` (or `https://shooaibhaidari1406.github.io/balance-sort/` — AdMob automatically crawls the root domain `shooaibhaidari1406.github.io/app-ads.txt`).
+- Because your site is hosted at the root (`https://shoaib.github.io/`), `https://shoaib.github.io/app-ads.txt` is automatically in the exact root location required by AdMob.
+- In **Google Play Console > Grow > Store presence > Store settings > Developer website**, enter `https://shoaib.github.io/`.
 - Never block `app-ads.txt` in `robots.txt`.
 
 ## Live URLs to Paste into Google Play Console
 
-Assuming repo `https://shooaibhaidari1406.github.io/balance-sort/`:
-
 | Play Console Field | URL |
 | --- | --- |
-| Developer Website | `https://shooaibhaidari1406.github.io/balance-sort/` |
-| Privacy Policy URL | `https://shooaibhaidari1406.github.io/balance-sort/privacy.html` |
-| Terms of Service URL | `https://shooaibhaidari1406.github.io/balance-sort/terms.html` |
-| Support / Help URL | `https://shooaibhaidari1406.github.io/balance-sort/support.html` |
+| Developer Website | `https://shoaib.github.io/` |
+| Privacy Policy URL | `https://shoaib.github.io/privacy.html` |
+| Terms of Service URL | `https://shoaib.github.io/terms.html` |
+| Support / Help URL | `https://shoaib.github.io/support.html` |
 | Support Email | `shooaibhaidari1406@gmail.com` |
-| AdMob `app-ads.txt` | `https://shooaibhaidari1406.github.io/app-ads.txt` |
+| AdMob `app-ads.txt` | `https://shoaib.github.io/app-ads.txt` |
