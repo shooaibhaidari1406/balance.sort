@@ -1,6 +1,8 @@
 {
   "appName": "Balance Sort",
   "packageName": "com.haidaritechnologies.balancesort",
+  "developerName": "Sajad Hussain Azizi",
+  "supportEmail": "shooaibhaidari25@gmail.com",
   "version": "1.0.0",
   "versionCode": 1,
   "minAndroidSdk": 24,
@@ -10,7 +12,7 @@
   "localStorageKey": "bsort_save_v1",
   "urls": {
     "developerWebsite": "https://shooaibhaidari1406.github.io/balance.sort/",
-    "landingPage": "https://shoaib.github.io/",
+    "landingPage": "https://shooaibhaidari1406.github.io/balance.sort/",
     "privacyPolicy": "https://shooaibhaidari1406.github.io/balance.sort/privacy.html",
     "termsOfService": "https://shooaibhaidari1406.github.io/balance.sort/terms.html",
     "supportPage": "https://shooaibhaidari1406.github.io/balance.sort/support.html",

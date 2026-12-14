@@ -3,25 +3,25 @@
   "tagline": "Sort the colors. Balance the seesaw. Play anywhere offline.",
   "shortDescription": "Sort colorful weighted balls into glass tubes and balance the seesaw across 5,000+ calm offline puzzle levels.",
   "version": "1.0.0",
-  "packageName": "com.shooaibhaidari.balancesort",
+  "packageName": "com.haidaritechnologies.balancesort",
   "category": "Puzzle",
   "developer": {
-    "name": "Shooaib Haidari",
+    "name": "Sajad Hussain Azizi",
     "handle": "shooaibhaidari1406",
-    "email": "shooaibhaidari1406@gmail.com",
-    "website": "https://shoaib.github.io"
+    "email": "shooaibhaidari25@gmail.com",
+    "website": "https://shooaibhaidari1406.github.io/balance.sort/"
   },
   "urls": {
-    "home": "https://shoaib.github.io/",
-    "privacy": "https://shoaib.github.io/privacy.html",
-    "terms": "https://shoaib.github.io/terms.html",
-    "support": "https://shoaib.github.io/support.html",
-    "appAdsTxt": "https://shoaib.github.io/app-ads.txt",
-    "googlePlay": "https://play.google.com/store/apps/details?id=com.shooaibhaidari.balancesort"
+    "home": "https://shooaibhaidari1406.github.io/balance.sort/",
+    "privacy": "https://shooaibhaidari1406.github.io/balance.sort/privacy.html",
+    "terms": "https://shooaibhaidari1406.github.io/balance.sort/terms.html",
+    "support": "https://shooaibhaidari1406.github.io/balance.sort/support.html",
+    "appAdsTxt": "https://shooaibhaidari1406.github.io/app-ads.txt",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.haidaritechnologies.balancesort"
   },
   "legal": {
-    "effectiveDate": "2026-12-13",
-    "lastUpdated": "December 13, 2026",
+    "effectiveDate": "2026-12-14",
+    "lastUpdated": "December 14, 2026",
     "minimumAge": 13,
     "storageKey": "bsort_save_v1",
     "collectsPersonalData": false,
@@ -31,7 +31,7 @@
     "usesAdMob": true
   },
   "admob": {
-    "publisherId": "pub-0000000000000000",
+    "publisherId": "pub-7042132925853721",
     "formats": ["Banner", "Interstitial", "Rewarded"],
     "usesGoogleUmpConsent": true
   },

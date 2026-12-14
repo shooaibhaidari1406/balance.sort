@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shoaib.github.io/sitemap.xml
+Sitemap: https://shooaibhaidari1406.github.io/balance.sort/sitemap.xml

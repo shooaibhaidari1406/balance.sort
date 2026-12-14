@@ -1,45 +1,42 @@
 # Balance Sort — Official Website & Google Play Legal Pages
 
-Static companion website for **Balance Sort** (Android puzzle game), ready to upload directly to **GitHub Pages** and link from **Google Play Console** and **Google AdMob**.
+Static companion website for **Balance Sort** (`com.haidaritechnologies.balancesort`), developed by **Sajad Hussain Azizi**, ready for **GitHub Pages**, **Google Play Console**, and **Google AdMob**.
 
 ## Files Included
 
-- `index.html` — Official game landing page (overview, 5,000+ levels, 5 worlds, 10 skins, links to legal pages)
-- `privacy.html` — Google Play Console & Google AdMob compliant Privacy Policy, Data Safety summary, GDPR/CCPA, Children's Privacy, Permissions, and Data Deletion instructions
-- `terms.html` — Terms of Service covering offline local saves (`bsort_save_v1`), virtual items (no real-money IAP), and AdMob ads
-- `support.html` — Player FAQ and working support contact form (`mailto:` + copy-to-clipboard fallback)
-- `style.css` — Shared responsive stylesheet (light & dark mode, zero external font/CDN dependencies)
-- `site.json` — Central metadata file (app name, version, developer email, URLs, Play Store link)
-- `config.json` — App & AdMob configuration reference (`DEFAULT_AD_CONFIG`, ad units, permissions, `GameBridge` contract, 10 skins)
-- `app-ads.txt` — IAB Tech Lab `app-ads.txt` file for Google AdMob seller verification
-- `robots.txt` & `sitemap.xml` — Crawler rules allowing Google Play & AdMob bots to verify all pages
-- `assets/icon.png` & `assets/logo_title.png` — Official Balance Sort app icon and title logo
-- `PLAY_CONSOLE_CHECKLIST.md` — Complete copy-paste answers for Google Play Console Store Listing, Data Safety, Content Rating, and AdMob setup
+- `index.html` — Official game landing page
+- `privacy.html` — Google Play Console & Google AdMob compliant Privacy Policy, Data Safety summary, GDPR/CCPA, Children's Privacy, Permissions, and Data Deletion guide
+- `terms.html` — Terms of Service covering offline local saves (`bsort_save_v1`), virtual items, and AdMob ads
+- `support.html` — Player FAQ and working support contact form (`shooaibhaidari25@gmail.com`)
+- `style.css` — Shared responsive stylesheet (light & dark mode, zero external dependencies)
+- `site.json` — Central website metadata (`Sajad Hussain Azizi`, `shooaibhaidari25@gmail.com`, `com.haidaritechnologies.balancesort`)
+- `config.json` — App & Google AdMob configuration (`ca-app-pub-7042132925853721~3465386999` and live Ad Unit IDs)
+- `app-ads.txt` — IAB Tech Lab `app-ads.txt` (`google.com, pub-7042132925853721, DIRECT, f08c47fec0942fa0`)
+- `robots.txt` & `sitemap.xml` — Crawler configuration
+- `assets/icon.png` & `assets/logo_title.png` — Official Balance Sort icon and logo
+- `PLAY_CONSOLE_CHECKLIST.md` — Copy-paste guide for Google Play Console Store Listing, Data Safety, and release settings
 
-## Quick Setup for GitHub Pages (3 Steps)
+## Critical Note for `app-ads.txt`
 
-### 1. Edit Your Real IDs
-Before publishing, update these 3 placeholder values:
-1. **`app-ads.txt`**: Replace `pub-0000000000000000` with your real Google AdMob Publisher ID (found in AdMob > Settings > Account Information).
-2. **`site.json`** & **`config.json`**: Confirm your Android `packageName` (e.g., `com.shooaibhaidari.balancesort`), `googlePlay` URL, and AdMob `adUnits`.
-3. **In-game Privacy Link**: In the game project's `src/config.ts`, confirm `PRIVACY_URL` matches your live `privacy.html` URL.
+Google AdMob checks `app-ads.txt` strictly at the **root domain**:
+`https://shooaibhaidari1406.github.io/app-ads.txt`
 
-### 2. Upload to GitHub Pages
-Upload everything inside this folder to your GitHub repository (for example, `shooaibhaidari1406.github.io` or `balance-sort`), then enable **Settings > Pages > Deploy from branch (`main` / root)**.
+Make sure the line below is present inside your root repository `shooaibhaidari1406.github.io` (inside its `app-ads.txt` file):
 
-### 3. Critical Rule for `app-ads.txt`
-Google AdMob **only checks `app-ads.txt` at the root of your domain**:
-- Because your site is hosted at the root (`https://shoaib.github.io/`), `https://shoaib.github.io/app-ads.txt` is automatically in the exact root location required by AdMob.
-- In **Google Play Console > Grow > Store presence > Store settings > Developer website**, enter `https://shoaib.github.io/`.
-- Never block `app-ads.txt` in `robots.txt`.
+```text
+google.com, pub-7042132925853721, DIRECT, f08c47fec0942fa0
+```
 
-## Live URLs to Paste into Google Play Console
+## Live URLs for Google Play Console
 
-| Play Console Field | URL |
+| Play Console Field | Value |
 | --- | --- |
-| Developer Website | `https://shoaib.github.io/` |
-| Privacy Policy URL | `https://shoaib.github.io/privacy.html` |
-| Terms of Service URL | `https://shoaib.github.io/terms.html` |
-| Support / Help URL | `https://shoaib.github.io/support.html` |
-| Support Email | `shooaibhaidari1406@gmail.com` |
-| AdMob `app-ads.txt` | `https://shoaib.github.io/app-ads.txt` |
+| Developer Name | `Sajad Hussain Azizi` |
+| Package Name | `com.haidaritechnologies.balancesort` |
+| Support Email | `shooaibhaidari25@gmail.com` |
+| Developer Website | `https://shooaibhaidari1406.github.io/balance.sort/` |
+| Privacy Policy URL | `https://shooaibhaidari1406.github.io/balance.sort/privacy.html` |
+| Terms of Service URL | `https://shooaibhaidari1406.github.io/balance.sort/terms.html` |
+| Support / Help URL | `https://shooaibhaidari1406.github.io/balance.sort/support.html` |
+| Remote `configUrl` | `https://shooaibhaidari1406.github.io/balance.sort/config.json` |
+| AdMob `app-ads.txt` (root) | `https://shooaibhaidari1406.github.io/app-ads.txt` |
