@@ -1,5 +1,1 @@
-# Balance Sort - Authorized Digital Sellers for Mobile Apps (IAB Tech Lab)
-# IMPORTANT: Make sure this exact line is also in your ROOT domain file:
-# https://shooaibhaidari1406.github.io/app-ads.txt
-
 google.com, pub-7042132925853721, DIRECT, f08c47fec0942fa0
